@@ -1,0 +1,88 @@
+body{
+    background-color:black;
+}
+#myH1{
+    color: cadetblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    text-align: center;
+}
+p{
+    color:blanchedalmond;
+}
+h1{
+    color-interpolation-filters: auto;
+    color: blueviolet;
+    caption-side: top;
+    font-size: 8vw;
+    text-align: center;
+
+}
+ h2,h3{
+    text-align: center;
+    color: honeydew;
+}
+#myP{
+    color:antiquewhite;
+    font-size: 1em;
+}
+button{
+    border-radius: 40px;
+    margin: 30px;
+    align-items: center;
+    margin-left: 100px;
+
+    }
+    button:hover{
+        color: #8713f3;
+    }
+    button:active{
+        color: darkgreen;
+        background-color: aqua;
+    }
+    .image {
+          display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+    .image img{
+        border-radius:50%;
+        width: 200px;
+        height:200px;
+        animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+        0% { transform: translateX(0); }
+        25% { transform: translateX(-100px); }
+        50% { transform: translateX(0); }
+        75% { transform: translateX(100px); }
+        100% { transform: translateX(0); }
+    }
+    form{
+        color: blanchedalmond;
+        margin: 30px;
+    }
+    .typing{
+        width:100px ;
+        height:50px ;
+        overflow:hidden ;                   
+        white-space:nowrap ;
+        border-right: 2px solid blue;
+        animation: typing 3s steps(40);forwards,blink 0.7s infinite
+    }
+    @keyframes typing{
+        from{width 0%}
+        to{width: 100%;}
+    }
+    @keyframes blink{
+        50%{border-color: transparent;}
+    }
+    a:link{
+        color:chocolate;
+
+    }
+    a:active{
+        color:crimson;
+    }
